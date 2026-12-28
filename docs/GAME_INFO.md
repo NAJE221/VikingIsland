@@ -1,6 +1,6 @@
 <img src="images/main_image.jpeg" width="auto" alt="Лучник" style="display: block; margin: 20 auto;">
 
->**Цель игры:** набрать больше всех победных очков к концу партии. Для этого нужно выставлять викингов на карту, добывать ресурсы, захватывать здания, заполнять драккары, забирать трофеи и завершать стройки на личном планшете фьорда.
+**Цель игры:** набрать больше всех победных очков к концу партии. Для этого нужно выставлять викингов на карту, добывать ресурсы, захватывать здания, заполнять драккары, забирать трофеи и завершать стройки на личном планшете фьорда.
 
 ## Основные механики игры
 
@@ -9,7 +9,7 @@
 
 **У каждого игрока свой викинг.**
 
-<p>
+<p align="center">
   <img src="images/vikings/archer.webp" width="150" alt="Лучник">
   <img src="images/vikings/swordsman.webp" width="150" alt="Мечник">
   <img src="images/vikings/axeman.webp" width="150" alt="Топорщик">
@@ -30,19 +30,25 @@
 
 * **Дом:** берётся по 1 тайлу дома за каждый дом, соседствующий с выставленным викингом.
 
-  <img src="images/resources/home_color.webp" width="110" alt="Дом" style="display: block; margin: 20 auto;">
+  <p align="center">
+    <img src="images/resources/home_color.webp" width="110" alt="Дом">
+  </p>
 
 * **Сторожевая башня:** срабатывает при соединении башен своими викингами — берётся по 1 тайлу за каждую башню в связке (повторный захват возможен только при добавлении новой башни).
 
-  <img src="images/resources/tower_color.webp" width="110" alt="Сторожевая башня" style="display: block; margin: 20 auto;">
+  <p align="center">
+    <img src="images/resources/tower_color.webp" width="110" alt="Сторожевая башня">
+  </p>
 
 * **Замок:** привязана к размеру связной группы своих викингов, касающейся замка — 1 тайл за каждые 4 викинга в группе (при росте группы добирают только за «новые» четвёрки, за которые ещё не получали).
 
-  <img src="images/resources/castle_color.webp" width="110" alt="Замок" style="display: block; margin: 20 auto;">
+  <p align="center">
+    <img src="images/resources/castle_color.webp" width="110" alt="Замок">
+  </p>
 
 **Здание приняло белый облик - соответвующее здание закончилось в соответвующем тайле.**
 
-<p style="text-align: center; margin: 20px auto;">
+<p align="center">
   <img src="images/default_builders/home_default.webp" width="110" alt="Белый дом">
   <img src="images/default_builders/tower_default.webp" width="110" alt="Белая сторожевая башня">
   <img src="images/default_builders/castle_default.webp" width="110" alt="Белый замок">
@@ -53,16 +59,16 @@
 
 * **Ресурсы** — это валюта и условия для заполнения драккаров и завершения строек. Древесина, овцы , золото также дают очки.
 
-  <p style="text-align: center; margin: 20px auto;">
+  <p align="center">
     <img src="images/resources/forest_one.webp" width="100" alt="Древесина">
     <img src="images/resources/knight_one.webp" width="100" alt="Рыцарь">
     <img src="images/resources/sheep_one.webp" width="100" alt="Овца">
     <img src="images/resources/golden_one.webp" width="100" alt="Золото">
-  </p>
+</p>
 
 * **Топоры** используются для получения трофеев с поля трофеев.
 
-  <p style="text-align: center; margin: 20px auto;">
+  <p align="center">
     <img src="images/axes/axes_3score.webp" width="100" alt="Трофей за 3 очка">
     <img src="images/axes/axes_6score.webp" width="100" alt="Трофей за 6 очков">
     <img src="images/axes/axes_10score.webp" width="100" alt="Трофей за 10 очков">
@@ -72,7 +78,7 @@
 
 * **Драккары** заполняются ресурсами/бонусами с поля океана и приносят очки за соответствующие типы ресурсов или зданий. Их можно взять 1 раз за ход. Каждый недостроенный драккар — -5 к итоговому счёту (драккар считается достроенным, когда вокруг него есть ресурсы, указанные у него на парусе).
 
-  <p style="text-align: center; margin: 20px auto;">
+  <p align="center">
     <img src="images/drakkars/drakkar_castle.webp" width="100" alt="Драккар замка">
     <img src="images/drakkars/drakkar_forest.webp" width="100" alt="Драккар леса">
     <img src="images/drakkars/drakkar_golden.webp" width="100" alt="Драккар золота">
@@ -86,7 +92,7 @@
 
 На планшете фьорда у каждого игрока есть стартовые стройки (порт, алтарь, дворец ярла), которые завершаются при выполнении условий и дают очки.
 
-<p style="text-align: center; margin: 20px auto;">
+<p align="center">
   <img src="images/builders/altar.webp" width="100" alt="Алтарь">
   <img src="images/builders/castle_yarl.webp" width="100" alt="Дворец ярла">
   <img src="images/builders/port.webp" width="100" alt="Порт">
@@ -94,17 +100,23 @@
 
 ### Жетоны щитов (один щит можно использовать один раз за игру).
 
-<img src="images/shields/shield_doable_heroes.webp" width="100" alt="Щит дополнительного героя" style="display: block; margin: 20 auto;">
+<p align="center">
+    <img src="images/shields/shield_doable_heroes.webp" width="100" alt="Щит дополнительного героя">
+</p>
 
->**Щит +1 герой - дает возможность сходить вторым героем за ход**
+>**+1 герой - дает возможность сходить вторым героем за ход**
 
-<img src="images/shields/shield_double_resource.webp" width="100" alt="Щит удвоения ресурса" style="display: block; margin: 20 auto;">
+<p align="center">
+    <img src="images/shields/shield_double_resource.webp" width="100" alt="Щит удвоения ресурса">
+</p>
 
->**Щит x2 ресурс - если игрок сходит героем после применения этого щита , то в его инвентарь попадет x2 ресурса**
+>**x2 ресурс - если игрок сходит героем после применения этого щита , то в его инвентарь попадет x2 ресурса**
 
-<img src="images/shields/shield_double_resource.webp" width="100" alt="Щит занятия занятой ячейки" style="display: block; margin: 20 auto;">
+<p align="center">
+    <img src="images/shields/shield_double_resource.webp" width="100" alt="Щит занятия занятой ячейки">
+</p>
 
->**Щит встать на занятый тайл - позволяет сходить на уже занятый тайл.**
+>**Встать на занятый тайл - позволяет сходить на уже занятый тайл противником. Не сработает на тайл где стоит твой викинг**
 
 ### 5. Конец игры и подсчёт очков
 ---
