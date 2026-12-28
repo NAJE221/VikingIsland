@@ -2,10 +2,10 @@
 ## Автоматический запуск (рекомендуется)
 
 1. Перейдите в раздел **[Releases](https://github.com/NAJE221/VikingIsland/releases)** и скачайте последнюю версию:
-   - `VikingIsland-Server-1.0.exe` - сервер
-   - `VikingIsland-Setup-1.0.exe` - клиент (.NET MAUI)
-2. **Сначала** запустите **`VikingIsland-Server-1.0.exe`**.
-3. **Затем** запустите **`VikingIsland-Setup-1.0.exe`**.
+   - `VikingIsland-Server-v1.0-Windows-x64.exe` - сервер
+   - `VikingIsland-Setup-v1.0-Windows-x64.exe` - клиент (.NET MAUI)
+2. **Сначала** запустите **`VikingIsland-Server-v1.0-Windows-x64.exe`**.
+3. **Затем** запустите **`VikingIsland-Setup-v1.0-Windows-x64.exe`**.
 
 ## Как начать игру
 В окне клиента введите **уникальное** имя пользователя и введите **IP сервера** к которому хотите подключиться. Далее нажмите кнопку Вход.
