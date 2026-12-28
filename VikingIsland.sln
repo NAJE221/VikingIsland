@@ -7,7 +7,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VikingIsland.Server", "Viki
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VikingIsland.Core", "VikingIsland.Core\VikingIsland.Core.csproj", "{CB353B25-81BF-4F08-A502-0B094FB81821}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "VikingIsland.MAUI", "VikingIsland.MAUI\VikingIsland.MAUI.csproj", "{6FDD68D5-1CB3-4A18-A75D-DA49A48802FB}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "VikingIsland.MAUI", "VikingIsland.MAUI\VikingIsland.MAUI.csproj", "{EF7C39EE-A4A9-4BAC-8420-A19B5010F19D}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -23,10 +23,10 @@ Global
 		{CB353B25-81BF-4F08-A502-0B094FB81821}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CB353B25-81BF-4F08-A502-0B094FB81821}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CB353B25-81BF-4F08-A502-0B094FB81821}.Release|Any CPU.Build.0 = Release|Any CPU
-		{6FDD68D5-1CB3-4A18-A75D-DA49A48802FB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{6FDD68D5-1CB3-4A18-A75D-DA49A48802FB}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{6FDD68D5-1CB3-4A18-A75D-DA49A48802FB}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{6FDD68D5-1CB3-4A18-A75D-DA49A48802FB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF7C39EE-A4A9-4BAC-8420-A19B5010F19D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF7C39EE-A4A9-4BAC-8420-A19B5010F19D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF7C39EE-A4A9-4BAC-8420-A19B5010F19D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF7C39EE-A4A9-4BAC-8420-A19B5010F19D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
