@@ -131,7 +131,7 @@ public class MapRenderer(
         _heroRender.RenderHeroes(hexCell, left, top, z);
         
         _renderedHexes.Add(
-            new RenderedHex(hexCell, center, frame, image));;
+            new RenderedHex(hexCell, center, frame, image));
     }
 }
 

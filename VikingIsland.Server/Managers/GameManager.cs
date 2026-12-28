@@ -59,6 +59,7 @@ public class GameManager(
                 return (null, "Игра ещё не началась.");
 
             var player = CurrentSession.Players.FirstOrDefault(p => p.Id == playerId);
+            
             if (player is null || !CurrentSession.IsCurrentPlayer(player.Color))
                 return (null, "Сейчас не ваш ход.");
 

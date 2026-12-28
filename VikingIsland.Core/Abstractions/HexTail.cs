@@ -21,7 +21,7 @@ public abstract class HexTail(
 
     public int Row { get; set; } = row;
 
-    public HashSet<string> Occupants { get; } = [];
+    public List<string> Occupants { get; } = [];
 
     [JsonIgnore]
     public List<HexTail> Neighbors { get; } = [];

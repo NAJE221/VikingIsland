@@ -46,6 +46,10 @@ internal class MessageDispatcher(
             case ClientMessageType.EndTurn:
                 await OnEndTurnAsync(client);
                 break;
+            
+            case ClientMessageType.ActivateShield:
+                await OnActivateShieldAsync(client, request);
+                break;
 
             case ClientMessageType.TakeTile:
                 await OnTakeTileAsync(client, request);
@@ -53,10 +57,6 @@ internal class MessageDispatcher(
             
             case ClientMessageType.FinishGame:
                 await OnFinishGameAsync();
-                break;
-            
-            case ClientMessageType.ActivateShield:
-                await OnActivateShieldAsync(client, request);
                 break;
         }
     }
@@ -118,7 +118,6 @@ internal class MessageDispatcher(
         await BroadcastAsync(ServerMessageType.ShieldChanged, dto);
     }
     
-
     private async Task OnJoinLobbyAsync(
         ClientObject client,
         ClientRequestMessage request)

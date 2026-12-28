@@ -11,10 +11,11 @@ public class HeroRender(AbsoluteLayout map,
 {
     public void RenderHeroes(HexTail hexCell, double left, double top, int z)
     {
-        var heroes = currentSession.Players
-            .Where(p => hexCell.Occupants.Contains(p.Id))
+        var heroes = hexCell.Occupants.Select(o => currentSession.Players
+            .FirstOrDefault(p => p.Id == o))
+            .Where(p => p != null)
             .ToList();
-
+        
         var positions = heroes.Count switch
         {
             1 => new[]
@@ -48,10 +49,10 @@ public class HeroRender(AbsoluteLayout map,
 
         var imageWidth = heroes.Count switch
         {
-            1 => 60,
-            2 => 55,
-            3 => 50,
-            4 => 45,
+            1 => 65,
+            2 => 60,
+            3 => 55,
+            4 => 50,
             _ => 0
         };
 

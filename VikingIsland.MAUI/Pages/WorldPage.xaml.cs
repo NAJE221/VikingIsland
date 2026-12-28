@@ -42,6 +42,7 @@ public partial class WorldPage : ContentPage
     public WorldPage(GameSession session, TcpChatClient client)
     {
         InitializeComponent();
+        NavigationPage.SetHasNavigationBar(this, false);
         
 #if WINDOWS
         MapScroll.HandlerChanged += (_, _) =>
@@ -260,7 +261,7 @@ public partial class WorldPage : ContentPage
                 hex.Remaining = change.Remaining;
 
                 hex.Occupants.Clear();
-                hex.Occupants.UnionWith(
+                hex.Occupants.AddRange(
                     change.Heroes.Select(h => h.PlayerId));
             }
 
@@ -620,8 +621,6 @@ public partial class WorldPage : ContentPage
         {
             button.Source = HexCellImageMapping.Map(ShieldType.Closed);
             button.IsEnabled = true; 
-            button.Opacity = 0.45;
-            button.Scale = 1.0;
             return;
         }
 

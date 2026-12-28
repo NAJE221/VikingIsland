@@ -19,9 +19,10 @@ public static class TurnMapper
                 cell.Row,
                 cell.SubTypeHexCell,
                 cell.Remaining,
-                session.Players
-                    .Where(p => cell.Occupants.Contains(p.Id)) 
-                    .Select(p => new HeroDto(p.Id, p.Color))
+                cell.Occupants
+                    .Select(id => session.Players.FirstOrDefault(p => p.Id == id))
+                    .Where(p => p != null)
+                    .Select(p => new HeroDto(p!.Id, p.Color))
                     .ToList()))
             .ToList();
 

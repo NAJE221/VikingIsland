@@ -16,7 +16,7 @@ partial class ChatPage : ContentPage
     public ChatPage(TcpChatClient client)
     {
         InitializeComponent();
-        
+        NavigationPage.SetHasNavigationBar(this, false);
         _client = client;
 
         MessagesCollectionView.ItemsSource = Messages;

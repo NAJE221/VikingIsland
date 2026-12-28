@@ -183,6 +183,11 @@ public class TcpChatClient : IDisposable
 
                 break;
             }
+            
+            case ServerMessageType.ShieldChanged:
+                if (data.Deserialize<ShieldChangedDto>() is { } shieldDto)
+                    ShieldChangedReceived?.Invoke(shieldDto);
+                break;
 
             case ServerMessageType.TileTaken:
             {
@@ -213,11 +218,6 @@ public class TcpChatClient : IDisposable
 
                 break;
             }
-            
-            case ServerMessageType.ShieldChanged:
-                if (data.Deserialize<ShieldChangedDto>() is { } shieldDto)
-                    ShieldChangedReceived?.Invoke(shieldDto);
-                break;
 
             case ServerMessageType.ActionRejected:
             {

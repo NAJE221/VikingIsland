@@ -92,12 +92,11 @@ public class TileTakeService(
 
         var isAllowed = isFirstMove
             ? hex.Neighbors.Any(n => _drakkars.Contains(n.SubTypeHexCell))
-            : hex.Neighbors.Any(n => n.Occupants.Count > 0);
+            : hex.Neighbors.Any(n => n.Occupants.Count > 0 || _drakkars.Contains(n.SubTypeHexCell));
 
         if (!isAllowed)
             return TakeResult.NotAvailable;
 
-        // С OccupiedCell разрешаем встать даже на тайл, где уже стоит свой или чужой викинг
         var canEnterOccupied = IsShieldEnabled(player, ShieldType.OccupiedCell);
 
         if (hex.Occupants.Contains(player.Id) && !canEnterOccupied)
@@ -121,5 +120,8 @@ public class TileTakeService(
     }
 
     private static bool IsShieldEnabled(PlayerObject player, ShieldType type)
-        => player.Shields.TryGetValue(type, out var enabled) && enabled;
+    {
+        var shieldExist = player.Shields.TryGetValue(type, out var shieldEnable);
+        return shieldExist && shieldEnable;
+    }
 }
