@@ -29,7 +29,10 @@
         <ApplicationTitle>VikingIsland</ApplicationTitle>
 
         <!-- App Identifier -->
-        <ApplicationId>com.companyname.dotandgame</ApplicationId>
+        <ApplicationId>com.companyname.vikingisland</ApplicationId>
+
+        <!-- App Icon -->
+        <ApplicationIcon>Resources\AppIcon\icon.ico</ApplicationIcon>
 
         <!-- Versions -->
         <ApplicationDisplayVersion>1.0</ApplicationDisplayVersion>
@@ -45,13 +48,10 @@
         <TargetPlatformMinVersion Condition="$([MSBuild]::GetTargetPlatformIdentifier('$(TargetFramework)')) == 'windows'">10.0.17763.0</TargetPlatformMinVersion>
     </PropertyGroup>
 
+    
+    
+    
     <ItemGroup>
-        <!-- App Icon -->
-        <MauiIcon Include="Resources\AppIcon\appicon.svg" ForegroundFile="Resources\AppIcon\appiconfg.svg" Color="#512BD4" />
-      
-
-        <!-- Splash Screen -->
-        <MauiSplashScreen Include="Resources\Splash\splash.svg" Color="#512BD4" BaseSize="128,128" />
 
         <!-- Images -->
 		<MauiImage Include="Resources\Images\**\*" />

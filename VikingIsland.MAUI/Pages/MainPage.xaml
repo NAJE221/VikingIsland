@@ -18,25 +18,25 @@
 
             <Grid HorizontalOptions="Center" VerticalOptions="Center">
                 
-                <Label Text="Остров викингов" FontFamily="VikingCyr" FontSize="40" FontAttributes="Bold"
+                <Label Text="Viking Island" FontFamily="VikingCyr" FontSize="40" FontAttributes="Bold"
                        TextColor="#482B1B" TranslationX="-2.5" TranslationY="-2.5" />
-                <Label Text="Остров викингов" FontFamily="VikingCyr" FontSize="40" FontAttributes="Bold"
+                <Label Text="Viking Island" FontFamily="VikingCyr" FontSize="40" FontAttributes="Bold"
                        TextColor="#482B1B" TranslationX="2.5" TranslationY="-2.5" />
-                <Label Text="Остров викингов" FontFamily="VikingCyr" FontSize="40" FontAttributes="Bold"
+                <Label Text="Viking Island" FontFamily="VikingCyr" FontSize="40" FontAttributes="Bold"
                        TextColor="#482B1B" TranslationX="-2.5" TranslationY="2.5" />
-                <Label Text="Остров викингов" FontFamily="VikingCyr" FontSize="40" FontAttributes="Bold"
+                <Label Text="Viking Island" FontFamily="VikingCyr" FontSize="40" FontAttributes="Bold"
                        TextColor="#482B1B" TranslationX="2.5" TranslationY="2.5" />
-                <Label Text="Остров викингов" FontFamily="VikingCyr" FontSize="40" FontAttributes="Bold"
+                <Label Text="Viking Island" FontFamily="VikingCyr" FontSize="40" FontAttributes="Bold"
                        TextColor="#482B1B" TranslationX="0" TranslationY="-2.5" />
-                <Label Text="Остров викингов" FontFamily="VikingCyr" FontSize="40" FontAttributes="Bold"
+                <Label Text="Viking Island" FontFamily="VikingCyr" FontSize="40" FontAttributes="Bold"
                        TextColor="#482B1B" TranslationX="0" TranslationY="2.5" />
-                <Label Text="Остров викингов" FontFamily="VikingCyr" FontSize="40" FontAttributes="Bold"
+                <Label Text="Viking Island" FontFamily="VikingCyr" FontSize="40" FontAttributes="Bold"
                        TextColor="#482B1B" TranslationX="-2.5" TranslationY="0" />
-                <Label Text="Остров викингов" FontFamily="VikingCyr" FontSize="40" FontAttributes="Bold"
+                <Label Text="Viking Island" FontFamily="VikingCyr" FontSize="40" FontAttributes="Bold"
                        TextColor="#482B1B" TranslationX="2.5" TranslationY="0" />
 
 
-                <Label Text="Остров викингов"
+                <Label Text="Viking Island"
                        FontFamily="VikingCyr"
                        FontSize="40"
                        FontAttributes="Bold"
